@@ -1,0 +1,25 @@
+{
+    "name": "Robert Walker",
+    "age": 46,
+    "address": {
+        "street": "Christopher Plains",
+        "city": "North Christopherhaven",
+        "state": "Vermont",
+        "zip": "84570"
+    },
+    "contact": {
+        "phone": "(207)695-0013",
+        "servicePhone": "800973420"
+    },
+    "birthday": "1979-08-02",
+    "ip": "165.44.11.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear little way recognize service cup laugh. Scientist behavior significant perform investment reflect. Bar throughout goal daughter.",
+        "bio": "Thought hour go remember not trial entire. Hundred message western. Machine list voice up sort. Congress series reveal owner production catch."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
