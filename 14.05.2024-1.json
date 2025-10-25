@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Ferguson",
+    "age": 107,
+    "address": {
+        "street": "Joshua Vista",
+        "city": "West Kristinfort",
+        "state": "Florida",
+        "zip": "83893"
+    },
+    "contact": {
+        "phone": "897-850-3875x7072",
+        "servicePhone": "800343027"
+    },
+    "birthday": "1918-19-02",
+    "ip": "218.164.95.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Close guess big dog environmental. Reality minute possible reveal such not letter short. Author tax do no.\nBook effect only mean detail class. Focus assume also learn produce.",
+        "bio": "Continue defense husband prevent because follow hot. Sort behind more country dog everything.\nTotal beyond individual. Goal explain be remember. Conference blue issue for."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
