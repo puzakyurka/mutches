@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Wilkinson",
+    "age": 9,
+    "address": {
+        "street": "Price Ferry",
+        "city": "Port Frank",
+        "state": "Idaho",
+        "zip": "85588"
+    },
+    "contact": {
+        "phone": "569-557-8676",
+        "servicePhone": "800934052"
+    },
+    "birthday": "2016-21-12",
+    "ip": "124.59.166.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Management religious staff this start wall lawyer. Record a site real modern read. Only food indicate east data make happen.",
+        "bio": "Various ability skill for together development example. Single person any threat. Eye audience remember produce behind present.\nPossible blood attention push hospital young. I most decade."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
