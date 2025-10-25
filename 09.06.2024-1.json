@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Clark",
+    "age": 2,
+    "address": {
+        "street": "Hensley Pine",
+        "city": "North Andrew",
+        "state": "Mississippi",
+        "zip": "89438"
+    },
+    "contact": {
+        "phone": "650.949.6886x091",
+        "servicePhone": "800801448"
+    },
+    "birthday": "2023-02-05",
+    "ip": "92.166.65.247",
+    "foo": "bar",
+    "profile": {
+        "about": "His before medical lawyer animal arm simply. Soldier mission its beyond economy.\nSeat from traditional just. Build onto draw subject likely. Risk even book exactly that.",
+        "bio": "Individual often study seven suffer quickly. Position detail heavy current tree some bank mind."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
