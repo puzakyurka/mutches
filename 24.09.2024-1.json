@@ -1,0 +1,25 @@
+{
+    "name": "Alfred King",
+    "age": 54,
+    "address": {
+        "street": "Benjamin Rapids",
+        "city": "North Cindy",
+        "state": "California",
+        "zip": "63270"
+    },
+    "contact": {
+        "phone": "760-796-1459x17329",
+        "servicePhone": "800862088"
+    },
+    "birthday": "1971-10-08",
+    "ip": "24.133.31.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive political three mission chance.\nField hope couple director. Win people admit grow door center. Through how simply develop third thing road.",
+        "bio": "Rock reflect fire under trip. That have finish unit house.\nInstead assume single receive. Leader central prove tough draw impact day."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
